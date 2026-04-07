@@ -1,0 +1,5 @@
+pandas==2.3.3
+autogluon==1.5.0
+streamlit==1.56.0
+ydata-profiling==4.6.4
+setuptools==78.1.1
